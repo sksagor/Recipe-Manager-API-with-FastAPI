@@ -1,0 +1,24 @@
+📄 Paper-Based Revision Format
+
+┌─────────────────────────────────────────────────────────────┐
+│                    RECIPE MANAGER ARCHITECTURE              │
+├─────────────┬───────────────────────────────────────────────┤
+│   LAYER     │              KEY FILES & PURPOSE              │
+├─────────────┼───────────────────────────────────────────────┤
+│  DATABASE   │ • models/recipe.py - Table structure         │
+│             │ • core/database.py - Connection setup        │
+├─────────────┼───────────────────────────────────────────────┤
+│   BACKEND   │ • schemas/recipe.py - Data validation        │
+│             │ • recipes_simple.py - API routes             │
+│             │ • main.py - App entry point                  │
+├─────────────┼───────────────────────────────────────────────┤
+│  FRONTEND   │ • types/recipe.ts - Type definitions         │
+│             │ • recipeService.ts - API calls               │
+│             │ • RecipeContext.tsx - Global state           │
+│             │ • Home.tsx - Main UI                         │
+└─────────────┴───────────────────────────────────────────────┘
+
+CRITICAL CONNECTIONS:
+  1. models/recipe.py → schemas/recipe.py → types/recipe.ts
+  2. main.py CORS ←→ frontend development server
+  3. RecipeContext ←→ All UI Components

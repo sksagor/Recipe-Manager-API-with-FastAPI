@@ -1,0 +1,35 @@
+recipe_manager/
+app/
+├── main.py              # FastAPI entry point
+├── models/              # Database models (SQLAlchemy)
+│   ├── recipe.py        # Recipe table definition
+│   └── schemas.py       # Pydantic validation schemas
+├── api/v1/endpoints/    # REST API endpoints
+│   ├── recipes.py       # Advanced endpoints
+│   └── recipes_simple.py # Basic endpoints
+├── crud/                # Database operations
+│   └── recipe_crud.py   # CRUD functions
+└── core/                # Configuration
+    ├── config.py        # Settings
+    └── database.py      # DB connection
+frontend/src/
+├── App.tsx              # Root component
+├── main.tsx             # Entry point
+├── types/               # TypeScript interfaces
+│   └── recipe.ts        # Recipe data types
+├── services/            # API services
+│   ├── api.ts           # Axios config
+│   └── recipeService.ts # Recipe API calls
+├── context/             # State management
+│   └── RecipeContext.tsx # Global state
+├── pages/               # Page components
+│   ├── Home.tsx         # Main page
+│   ├── AddRecipe.tsx    # Create recipe
+│   ├── EditRecipe.tsx   # Update recipe
+│   └── RecipeDetails.tsx # View recipe
+├── components/          # UI components
+│   ├── Recipe/          # Recipe-specific
+│   ├── Common/          # Reusable
+│   └── Layout/          # Page layout
+└── utils/               # Helper functions
+    └── helpers.ts       # Utilities
